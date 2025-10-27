@@ -383,6 +383,17 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Ardity/Scripts/Samples/SampleCustomDelimiter.cs"
+"Assets/Ardity/Scripts/Samples/SampleMessageListener.cs"
+"Assets/Ardity/Scripts/Samples/SampleTearDown.cs"
+"Assets/Ardity/Scripts/Samples/SampleUserPolling_JustRead.cs"
+"Assets/Ardity/Scripts/Samples/SampleUserPolling_ReadWrite.cs"
+"Assets/Ardity/Scripts/SerialController.cs"
+"Assets/Ardity/Scripts/SerialControllerCustomDelimiter.cs"
+"Assets/Ardity/Scripts/Threads/AbstractSerialThread.cs"
+"Assets/Ardity/Scripts/Threads/SerialThread.cs"
+"Assets/Ardity/Scripts/Threads/SerialThreadCustomDelimiter.cs"
+"Assets/Ardity/Scripts/Threads/SerialThreadLines.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
 /deterministic
